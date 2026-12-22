@@ -1,0 +1,30 @@
+/* Maxwell S.A. — logo y sus animaciones. Valores desde tokens.css (--dur-*, --ease-*, --stagger). */
+.mx-logo { display: block; height: auto; overflow: visible; }
+.mx-logo--completo { width: 260px; }
+.mx-logo--isotipo { width: 96px; }
+.mx-logo__gear, .mx-logo__arc, .mx-logo__word, .mx-logo__tag { transform-box: view-box; transform-origin: var(--mx-gear-origin); }
+
+/* Entrada: la estela aparece de afuera hacia adentro, llega la rueda, después el nombre y la bajada. */
+.mx-logo--intro .mx-logo__arc { animation: mx-arc-in var(--dur-slow) var(--ease-out) both; animation-delay: calc(80ms + var(--i) * 110ms); }
+.mx-logo--intro .mx-logo__gear { animation: mx-gear-in 820ms var(--ease-out) 260ms both; }
+.mx-logo--intro .mx-logo__word { animation: mx-rise 640ms var(--ease-out) both; animation-delay: calc(620ms + var(--i) * var(--stagger)); }
+.mx-logo--intro .mx-logo__tag { animation: mx-fade 520ms var(--ease-in-out) both; animation-delay: calc(980ms + var(--i) * 14ms); }
+@keyframes mx-arc-in { from { opacity: 0; transform: translate(-14px, 12px); } }
+@keyframes mx-gear-in { from { opacity: 0; transform: translate(-40px, 30px) rotate(-14deg); } 60% { opacity: 1; } }
+@keyframes mx-rise { from { opacity: 0; transform: translateY(12px); } }
+@keyframes mx-fade { from { opacity: 0; } }
+
+/* Hover: la rueda avanza y vuelve, la estela se reaviva. */
+.mx-logo--hover:hover .mx-logo__gear, a:hover > .mx-logo--hover .mx-logo__gear { animation: mx-tick 640ms var(--ease-in-out); }
+.mx-logo--hover:hover .mx-logo__arc, a:hover > .mx-logo--hover .mx-logo__arc { animation: mx-trail 640ms var(--ease-in-out); animation-delay: calc(var(--i) * 60ms); }
+@keyframes mx-tick { 45% { transform: rotate(9deg); } }
+@keyframes mx-trail { 40% { opacity: .35; transform: translate(-5px, 4px); } }
+
+/* Carga: la estela pulsa en secuencia y la rueda marca el paso. */
+.mx-logo--loop .mx-logo__arc { animation: mx-pulse 1200ms var(--ease-in-out) infinite; animation-delay: calc((2 - var(--i)) * 150ms); }
+.mx-logo--loop .mx-logo__gear { animation: mx-tick 1200ms var(--ease-in-out) infinite; }
+@keyframes mx-pulse { 0%, 100% { opacity: .2; } 45% { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .mx-logo * { animation: none !important; }
+}

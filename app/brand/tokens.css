@@ -1,0 +1,76 @@
+/* Maxwell S.A. — generated from tokens.json */
+:root, [data-theme="light"] {
+  --navy-950: #171039;
+  --navy-900: #1e1738;
+  --navy-600: #555068;
+  --navy-400: #8a8697;
+  --navy-200: #bab8c4;
+  --navy-50: #e8e8eb;
+  --orange-500: #de6214;
+  --orange-700: #a8450b;
+  --orange-300: #ea9f6f;
+  --white: #ffffff;
+  --surface: #ffffff;
+  --surface-alt: var(--navy-50);
+  --ink: var(--navy-900);
+  --ink-muted: var(--navy-600);
+  --on-strong: #ffffff;
+  --accent: var(--orange-500);
+  --accent-text: var(--orange-700);
+  --on-accent: var(--navy-900);
+  --accent-soft: var(--orange-300);
+  --line: var(--navy-200);
+  --overlay: #171039b8;
+}
+[data-theme="dark"] {
+  --surface: var(--navy-950);
+  --surface-alt: var(--navy-900);
+  --ink: #ffffff;
+  --ink-muted: var(--navy-200);
+  --accent: var(--orange-500);
+  --accent-text: var(--orange-500);
+  --on-accent: var(--navy-900);
+  --accent-soft: var(--orange-300);
+  --line: #3a3460;
+}
+:root {
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --radius-none: 0px;
+  --dur-fast: 140ms;
+  --dur-base: 260ms;
+  --dur-slow: 520ms;
+  --dur-reveal: 760ms;
+  --dur-logo: 1400ms;
+  --stagger: 45ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-mech: cubic-bezier(0.7, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --cut-angle: 67deg;
+  --cut-skew: -23deg;
+  --logo-min-digital: 120px;
+  --isotipo-min-digital: 24px;
+  --font-display: "Barlow Semi Condensed", "Barlow", system-ui, sans-serif;
+  --font-sans: "Barlow", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+.display { font-family: var(--font-display); font-size: 72px; line-height: 72px; font-weight: 700; letter-spacing: -0.01em; }
+.h1 { font-family: var(--font-display); font-size: 48px; line-height: 52px; font-weight: 700; }
+.h2 { font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 600; }
+.h3 { font-family: var(--font-display); font-size: 26px; line-height: 32px; font-weight: 600; }
+.band { font-family: var(--font-display); font-size: 16px; line-height: 20px; font-weight: 700; letter-spacing: 0.32em; }
+.overline { font-family: var(--font-display); font-size: 13px; line-height: 16px; font-weight: 600; letter-spacing: 0.14em; }
+.lead { font-family: var(--font-sans); font-size: 20px; line-height: 30px; font-weight: 400; }
+.body { font-family: var(--font-sans); font-size: 17px; line-height: 27px; font-weight: 400; }
+.caption { font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 500; }
+.data { font-family: var(--font-mono); font-size: 14px; line-height: 20px; font-weight: 500; }
+@font-face { font-family: "Barlow"; src: url("fonts/barlow-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("fonts/barlow-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("fonts/barlow-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("fonts/barlow-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow Semi Condensed"; src: url("fonts/barlow-semi-condensed-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow Semi Condensed"; src: url("fonts/barlow-semi-condensed-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("fonts/ibm-plex-mono-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }

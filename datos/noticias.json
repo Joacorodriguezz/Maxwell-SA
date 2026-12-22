@@ -1,0 +1,80 @@
+[
+  {
+    "id": "que-revisar-antes-de-modificar-una-caneria-en-servicio",
+    "titulo": "Qué revisar antes de modificar una cañería en servicio",
+    "bajada": "Cinco preguntas que conviene responder en la oficina, antes de que alguien apague una bomba.",
+    "texto": "La primera pregunta es si el plano dice la verdad. En plantas con muchos años, la línea real suele tener cambios que nadie dibujó. Por eso el relevamiento va antes que el cálculo.\n\nDespués vienen las otras cuatro: qué presión y temperatura soporta la línea, cómo cambian los esfuerzos en los apoyos, dónde se puede aislar el tramo y cuánto tiempo puede estar parado.\n\nCon esas respuestas, la intervención se planifica. Sin ellas, se improvisa.",
+    "categoria": "Técnica",
+    "fecha": "2026-12-03",
+    "foto": "muestra-2.jpg",
+    "alt": "Técnico con casco revisando bombas y cañerías en una sala",
+    "fijada": false,
+    "publicada": true,
+    "muestra": true
+  },
+  {
+    "id": "una-subestacion-nueva-del-unifilar-a-la-puesta-en-marcha",
+    "titulo": "Una subestación nueva, del unifilar a la puesta en marcha",
+    "bajada": "Contamos cómo se organizó la ingeniería de una subestación de media tensión: qué se definió primero, qué se resolvió en obra y qué dejamos documentado.",
+    "texto": "El proyecto empezó por el diagrama unifilar. Antes de dibujar un solo soporte, definimos junto al cliente qué cargas tenían que seguir en servicio durante los trabajos.\n\nCon esa base hicimos los estudios de cortocircuito y de flujo de carga, elegimos los equipos y armamos los planos de montaje. La obra se dividió en dos cortes programados.\n\nEl último paso fue el conforme a obra: los planos quedaron actualizados con lo que realmente se construyó, para que mantenimiento trabaje con información confiable.",
+    "categoria": "Obras",
+    "fecha": "2026-12-14",
+    "foto": "muestra-1.jpg",
+    "alt": "Transformador de potencia en una subestación al aire libre",
+    "fijada": true,
+    "publicada": true,
+    "muestra": true
+  },
+  {
+    "id": "fundaciones-listas-para-un-nuevo-puente-de-canerias",
+    "titulo": "Fundaciones listas para un nuevo puente de cañerías",
+    "bajada": "Terminó la etapa de hormigón y la semana próxima empieza el montaje de la estructura metálica.",
+    "texto": "Las bases se calcularon con el estudio de suelos y las cargas de las cañerías llenas de agua, que es la condición más exigente durante la prueba hidráulica.\n\nDurante la obra verificamos la posición de cada anclaje antes de hormigonar. Corregir un perno en el plano lleva minutos; en el hormigón, días.",
+    "categoria": "Obras",
+    "fecha": "2026-11-20",
+    "foto": "muestra-3.jpg",
+    "alt": "Armadura de acero preparada para hormigonar",
+    "fijada": false,
+    "publicada": true,
+    "muestra": true
+  },
+  {
+    "id": "como-trabajan-juntos-los-seis-departamentos",
+    "titulo": "Cómo trabajan juntos los seis departamentos",
+    "bajada": "Un mismo proyecto pasa por procesos, mecánica, civil, instrumentación, saneamiento y electricidad. Así evitamos que se crucen.",
+    "texto": "Cada especialidad trabaja sobre el mismo plano general. Cuando una cañería cambia de lugar, civil y electricidad lo ven ese mismo día.\n\nUna vez por semana revisamos las interferencias y dejamos por escrito quién resuelve cada una.",
+    "categoria": "Empresa",
+    "fecha": "2026-11-06",
+    "foto": "muestra-4.jpg",
+    "alt": "Chimeneas y estructura de una planta industrial",
+    "fijada": false,
+    "publicada": true,
+    "muestra": true
+  },
+  {
+    "id": "instrumentar-un-tanque-por-donde-empezar",
+    "titulo": "Instrumentar un tanque: por dónde empezar",
+    "bajada": "Nivel, temperatura y alarmas. Qué medir, con qué equipo y dónde llevar la señal.",
+    "texto": "Lo primero es saber para qué se mide. Un nivel para inventario pide más precisión que uno para evitar un desborde, y no siempre conviene resolver los dos con el mismo instrumento.\n\nLuego se define el recorrido de la señal hasta la sala de control y qué tiene que pasar si se corta.",
+    "categoria": "Técnica",
+    "fecha": "2026-10-22",
+    "foto": "muestra-5.jpg",
+    "alt": "Tanques de almacenaje al aire libre",
+    "fijada": false,
+    "publicada": true,
+    "muestra": true
+  },
+  {
+    "id": "buscamos-proyectista-de-estructuras",
+    "titulo": "Buscamos proyectista de estructuras",
+    "bajada": "Para sumarse al departamento civil, con base en La Plata. Esta búsqueda es un ejemplo.",
+    "texto": "Buscamos una persona con experiencia en planos de hormigón armado y estructuras metálicas.\n\nEsta búsqueda es un ejemplo del boceto. Cuando esté lista la recepción de CV, acá va a aparecer el botón para postularse.",
+    "categoria": "Búsquedas laborales",
+    "fecha": "2026-10-08",
+    "foto": "muestra-6.jpg",
+    "alt": "Personal trabajando en una excavación con encofrados",
+    "fijada": false,
+    "publicada": true,
+    "muestra": true
+  }
+]
