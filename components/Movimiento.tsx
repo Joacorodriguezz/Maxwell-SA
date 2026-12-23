@@ -1,23 +1,11 @@
 'use client';
-import { useEffect, useSyncExternalStore } from 'react';
-import { CLAVE, REDUCIDO } from './guion';
+import { useEffect } from 'react';
 
-const avisar = () => dispatchEvent(new Event('movimiento'));
-const suscribir = (f: () => void) => {
-  const mq = matchMedia(REDUCIDO);
-  const sistema = () => { let m = null; try { m = localStorage.getItem(CLAVE); } catch {} if (!m) document.documentElement.dataset.mov = mq.matches ? 'no' : 'si'; avisar(); };
-  addEventListener('movimiento', f); mq.addEventListener('change', sistema);
-  return () => { removeEventListener('movimiento', f); mq.removeEventListener('change', sistema); };
-};
-const estado = () => `${document.documentElement.dataset.mov}${matchMedia(REDUCIDO).matches ? '-reducido' : ''}`;
-
-/** Botón para activar la animación. Solo aparece si el sistema pide menos movimiento. */
+/** La animación está siempre activada (`data-mov="si"` en <html>). */
 export function Movimiento() {
-  const e = useSyncExternalStore(suscribir, estado, () => 'si'), activo = e.startsWith('si'), reducido = e.endsWith('reducido');
-
-  // Con ese ajuste, el navegador tampoco suaviza la rueda: si la persona eligió ver la animación, la suavizamos acá.
+  // Si el sistema pide menos movimiento, el navegador tampoco suaviza la rueda: la suavizamos acá.
   useEffect(() => {
-    if (!activo || !reducido) return;
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     let meta = 0, y = 0, id = 0, antes = 0;
     const parar = () => { cancelAnimationFrame(id); id = 0; };
     const paso = (t: number) => {
@@ -37,13 +25,7 @@ export function Movimiento() {
     };
     addEventListener('wheel', rueda, { passive: false }); addEventListener('keydown', parar); addEventListener('pointerdown', parar);
     return () => { parar(); removeEventListener('wheel', rueda); removeEventListener('keydown', parar); removeEventListener('pointerdown', parar); };
-  }, [activo, reducido]);
+  }, []);
 
-  if (!reducido) return null;
-  const cambiar = () => {
-    const m = activo ? 'no' : 'si'; document.documentElement.dataset.mov = m;
-    try { localStorage.setItem(CLAVE, m); } catch {}
-    avisar();
-  };
-  return <button className="movimiento" onClick={cambiar}>{activo ? 'Quitar animación' : 'Ver con animación'}</button>;
+  return null;
 }

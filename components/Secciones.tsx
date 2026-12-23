@@ -50,13 +50,14 @@ export function Departamentos() {
 
 export function ListaTrabajos() {
   const [f, setF] = useState<string>('Todos'), ver = TRABAJOS.filter(t => f === 'Todos' || t[0] === f);
+  const [todo, setTodo] = useState(false);
   return (
     <div className="lista-tr">
       <div className="filtros" role="group" aria-label="Filtrar por especialidad">
-        {['Todos', ...RUBROS].map(r => <button key={r} aria-pressed={f === r} onClick={() => setF(r)}>{r}</button>)}
+        {['Todos', ...RUBROS].map(r => <button key={r} aria-pressed={f === r} onClick={() => { setF(r); setTodo(false); }}>{r}</button>)}
       </div>
       <p className="solo-lector" role="status">{ver.length} trabajos</p>
-      <ul>{ver.map(([r, t, l, c]) => <li key={t}><h4>{t}</h4><span>{l}</span><span>{c}</span><span className="rubro">{r}</span></li>)}</ul>
+      <ul>{ver.slice(0, todo ? undefined : 6).map(([r, t, l, c]) => <li key={t}><h4>{t}</h4><span>{l}</span><span>{c}</span><span className="rubro">{r}</span></li>)}</ul>{ver.length > 6 && <button className="ver-mas" aria-expanded={todo} onClick={() => setTodo(!todo)}>{todo ? 'Ver menos' : `Ver los ${ver.length} trabajos`}</button>}
     </div>
   );
 }

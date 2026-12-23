@@ -25,6 +25,3 @@
 .mx-logo--loop .mx-logo__gear { animation: mx-tick 1200ms var(--ease-in-out) infinite; }
 @keyframes mx-pulse { 0%, 100% { opacity: .2; } 45% { opacity: 1; } }
 
-@media (prefers-reduced-motion: reduce) {
-  .mx-logo * { animation: none !important; }
-}

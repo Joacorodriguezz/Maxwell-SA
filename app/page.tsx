@@ -6,7 +6,7 @@ import { Escena } from '@/components/Escenas';
 import { Pie } from '@/components/Pie';
 import { Departamentos, Frase, ListaTrabajos } from '@/components/Secciones';
 import { DESTACADOS } from '@/components/contenido';
-import { CONTORNO, LUGARES } from '@/components/mapa';
+import { MapaObras } from '@/components/MapaObras';
 import { publicadas } from '@/lib/noticias';
 import Link from 'next/link';
 import './inicio.css';
@@ -51,10 +51,12 @@ export default async function Page() {
 
         <section className="clientes" id="clientes"><h2>Para quién trabajamos y qué hicimos</h2><ConTrabajos /></section>
 
-        <section className="donde" aria-labelledby="t-donde">
-          <div><h2 id="t-donde">Desde La Plata, a todo el país</h2><p>Trabajamos en refinerías, terminales, plantas y redes en estas localidades.</p><ul>{LUGARES.map(l => <li key={l.n}>{l.n}</li>)}</ul></div>
-          <svg viewBox="-6 -4 274 550" role="img" aria-label="Mapa de la Argentina con las localidades donde trabajamos"><path d={CONTORNO} />{LUGARES.map(l => <rect key={l.n} x={l.x - 3.5} y={l.y - 3.5} width="7" height="7"><title>{l.n}</title></rect>)}</svg>
+        <section className="consulta" aria-labelledby="t-consulta">
+          <div><h2 id="t-consulta">¿Tiene una obra para proyectar?</h2><p>Cuéntenos qué necesita a contacto@maxwellsa.com.ar.</p></div>
+          <a className="boton" href="mailto:contacto@maxwellsa.com.ar?subject=Consulta%20por%20un%20trabajo">Escribir por un trabajo</a>
         </section>
+
+        <MapaObras />
 
         <section className="calidad" aria-labelledby="t-calidad">
           <h2 id="t-calidad">Compromiso con la calidad</h2>
@@ -66,7 +68,6 @@ export default async function Page() {
           <ListaNoticias notas={notas} />
         </section>
 
-        <section className="equipo" id="equipo"><div><h2>Trabajar en Maxwell</h2><p>Buscamos profesionales y técnicos para nuestros seis departamentos. Si no hay una búsqueda abierta para su perfil, igual puede enviarnos su CV.</p><a className="boton" href="mailto:contacto@maxwellsa.com.ar?subject=Env%C3%ADo%20de%20CV">Enviar CV por correo</a></div></section>
       </main>
       <Pie />
     </>

@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
-import { GUION } from '../components/guion';
 import './brand/tokens.css';
 import './brand/logo.css';
 import './globals.css';
@@ -12,5 +11,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
-  return <html lang="es-AR" suppressHydrationWarning><body><script dangerouslySetInnerHTML={{ __html: GUION }} />{children}</body></html>;
+  return <html lang="es-AR" data-mov="si"><body>{children}</body></html>;
 }

@@ -2,7 +2,7 @@
 import Link from 'next/link';
 import { useRef, useSyncExternalStore } from 'react';
 
-const ENLACES = [['/#nosotros', 'Nosotros'], ['/#servicios', 'Servicios'], ['/#trabajos', 'Trabajos'], ['/#noticias', 'Noticias'], ['/#equipo', 'Trabajar en Maxwell'], ['/#contacto', 'Contacto']];
+const ENLACES = [['/#nosotros', 'Nosotros'], ['/#servicios', 'Servicios'], ['/#trabajos', 'Trabajos'], ['/#noticias', 'Noticias'], ['/trabajar', 'Trabajar en Maxwell'], ['/#contacto', 'Contacto']];
 
 const sinCambios = () => () => {};
 /** El aviso dice solo que hay una sesión abierta: no da acceso a nada. El permiso real lo comprueba el servidor. */
