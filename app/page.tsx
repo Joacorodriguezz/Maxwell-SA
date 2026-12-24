@@ -2,20 +2,23 @@ import { Cabecera } from '@/components/Cabecera';
 import { Inicio } from '@/components/Inicio';
 import { ListaNoticias } from '@/components/Noticias';
 import { ConTrabajos } from '@/components/Clientes';
-import { Escena } from '@/components/Escenas';
+import { Contacto } from '@/components/Contacto';
+import { clientes } from '@/components/clientes-datos';
+import { trabajosVisibles } from '@/lib/trabajos';
 import { Pie } from '@/components/Pie';
 import { Departamentos, Frase, ListaTrabajos } from '@/components/Secciones';
 import { DESTACADOS } from '@/components/contenido';
-import { MapaObras } from '@/components/MapaObras';
+import { Mapa3D } from '@/components/Mapa3D';
 import { publicadas } from '@/lib/noticias';
 import Link from 'next/link';
 import './inicio.css';
 import './noticias.css';
-import './escenas.css';
 import './clientes.css';
+import './contacto.css';
+import './mapa.css';
 
 export default async function Page() {
-  const notas = (await publicadas()).slice(0, 4);
+  const notas = (await publicadas()).slice(0, 4), trabajos = await trabajosVisibles();
   return (
     <>
       <a className="saltar" href="#contenido">Saltar al contenido</a>
@@ -40,23 +43,24 @@ export default async function Page() {
           <div className="destacados">
             {DESTACADOS.map(({ titulo, dato, texto, cliente, escena }) => (
               <article key={titulo}>
-                <div className="recorte"><Escena id={escena} /></div>
-                <div><p className="dato">{dato}</p><h3>{titulo}</h3><p>{texto}</p><p className="cliente">{cliente}</p></div>
+                <img src={`/portada/v1/obras/${escena}.webp`} srcSet={`/portada/v1/obras/${escena}-c.webp 960w, /portada/v1/obras/${escena}.webp 1920w`} sizes="(max-width: 899px) 100vw, 58vw" width={1920} height={1200} alt="" loading="lazy" decoding="async" />
+                <div className="obra-texto"><p className="dato">{dato}</p><div><h3>{titulo}</h3><p>{texto}</p><p className="cliente">{cliente}</p></div></div>
               </article>
             ))}
           </div>
+          <p className="aclara">Las imágenes son modelos 3D ilustrativos, no fotos de las obras.</p>
           <h3 className="mas">Más trabajos por especialidad</h3>
-          <ListaTrabajos />
+          <ListaTrabajos trabajos={trabajos} />
         </section>
 
-        <section className="clientes" id="clientes"><h2>Para quién trabajamos y qué hicimos</h2><ConTrabajos /></section>
+        <section className="clientes" id="clientes"><h2>Para quién trabajamos y qué hicimos</h2><ConTrabajos clientes={clientes(trabajos)} /></section>
 
         <section className="consulta" aria-labelledby="t-consulta">
-          <div><h2 id="t-consulta">¿Tiene una obra para proyectar?</h2><p>Cuéntenos qué necesita a contacto@maxwellsa.com.ar.</p></div>
-          <a className="boton" href="mailto:contacto@maxwellsa.com.ar?subject=Consulta%20por%20un%20trabajo">Escribir por un trabajo</a>
+          <div><h2 id="t-consulta">¿Tiene una obra para proyectar?</h2><p>Cuéntenos qué necesita y lo vemos con usted.</p></div>
+          <a className="boton" href="#contacto">Contar mi proyecto</a>
         </section>
 
-        <MapaObras />
+        <Mapa3D />
 
         <section className="calidad" aria-labelledby="t-calidad">
           <h2 id="t-calidad">Compromiso con la calidad</h2>
@@ -67,7 +71,7 @@ export default async function Page() {
           <div className="bloque-cab"><h2>Noticias</h2><Link className="enlace" href="/noticias">Ver todas</Link></div>
           <ListaNoticias notas={notas} />
         </section>
-
+        <Contacto />
       </main>
       <Pie />
     </>

@@ -1,6 +1,6 @@
 'use client';
 import { useRef, useState, type CSSProperties } from 'react';
-import { CLIENTES, type Cliente } from './clientes-datos';
+import type { Cliente } from './clientes-datos';
 
 /** El logo del cliente. Si todavía no tenemos su archivo, su nombre escrito. */
 function Marca({ c }: { c: Cliente }) {
@@ -9,14 +9,15 @@ function Marca({ c }: { c: Cliente }) {
 }
 
 /** Se elige un cliente y se ve qué se hizo para él. */
-export function ConTrabajos() {
-  const [i, setI] = useState(0), c = CLIENTES[i], ficha = useRef<HTMLDivElement>(null);
+export function ConTrabajos({ clientes }: { clientes: Cliente[] }) {
+  const [i, setI] = useState(0), c = clientes[i] ?? clientes[0], ficha = useRef<HTMLDivElement>(null);
   const [abierto, setAbierto] = useState(-1), todo = abierto === i;
   // En pantallas angostas la ficha queda debajo de la lista: la acercamos.
   const elegir = (k: number) => { setI(k); if (matchMedia('(max-width: 899px)').matches) ficha.current?.scrollIntoView({ block: 'start' }); };
+  if (!c) return null;
   return (
     <div className="cl-elige">
-      <ul className="cl-botones">{CLIENTES.map((x, k) => <li key={x.nombre}><button aria-pressed={k === i} aria-controls="cl-ficha" onClick={() => elegir(k)}><Marca c={x}  /></button></li>)}</ul>
+      <ul className="cl-botones">{clientes.map((x, k) => <li key={x.nombre}><button aria-pressed={k === i} aria-controls="cl-ficha" onClick={() => elegir(k)}><Marca c={x}  /></button></li>)}</ul>
       <div ref={ficha} className="cl-ficha" data-abierta={todo || undefined} id="cl-ficha" aria-live="polite">
         <div key={c.nombre}>
           <h3>{c.nombre}</h3>

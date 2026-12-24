@@ -140,7 +140,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 /* Equipo y contacto */
 .equipo { background: var(--navy-50); padding: 110px var(--lado); margin-top: 60px; }
 .equipo p { max-width: 58ch; margin: 18px 0 30px; color: var(--ink-muted); font-size: 20px; }
-.pie { background: var(--navy-950); color: #fff; padding: 110px var(--lado) 130px; display: grid; grid-template-columns: 7fr 5fr; gap: 60px; }
+.pie { background: var(--navy-950); color: #fff; padding: 80px var(--lado) 90px; display: grid; grid-template-columns: 7fr 5fr; gap: 60px; }
 .pie p { margin-top: 18px; color: var(--navy-200); } .pie h2 { max-width: 13ch; }
 .pie address { font-style: normal; display: grid; gap: 14px; align-content: start; font: 600 clamp(20px, 2vw, 28px)/1.3 var(--font-display); }
 .pie address a { text-decoration: none; width: fit-content; } .pie address a:hover { color: var(--orange-300); }

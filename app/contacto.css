@@ -1,0 +1,15 @@
+/* Contacto: el formulario es una hoja sobre la mesa de trabajo */
+.contacto { position: relative; display: grid; align-items: center; justify-items: end; min-height: calc(100vh - 88px); padding: 44px var(--lado); background: var(--navy-950); }
+.ct-escena img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 0 50%; }
+.ct-texto { position: relative; width: min(100%, clamp(480px, 41vw, 680px)); padding: 40px 44px 44px; background: #fff; color: var(--navy-900); clip-path: polygon(0 0, calc(100% - 46px) 0, 100% 46px, 100% 100%, 0 100%); }
+.contacto h2 { max-width: 12em; font-size: clamp(32px, 3vw, 50px); outline: 0; } .ct-texto h2 + p { margin-top: 10px; color: var(--ink-muted); } .ct-texto h2 + p a { color: var(--navy-900); font-weight: 600; white-space: nowrap; text-underline-offset: 4px; text-decoration-color: var(--orange-500); }
+.contacto form { display: grid; gap: 18px; margin-top: 26px; } .ct-dos { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; } .contacto label { display: grid; align-content: start; gap: 6px; min-width: 0; font-size: 17px; font-weight: 600; }
+.contacto :is(input, textarea) { width: 100%; padding: 12px 14px; border: 1px solid var(--navy-400); border-radius: 0; background: #f6f6f8; color: var(--navy-900); font: 400 18px/1.45 var(--font-sans); transition: border-color 150ms, box-shadow 150ms, background 150ms; } .contacto :is(input, textarea):hover { border-color: var(--navy-900); } .contacto :is(input, textarea):focus { outline: 0; border-color: var(--orange-500); background: #fff; box-shadow: 0 0 0 2px var(--orange-500); }
+.contacto textarea { resize: vertical; min-height: 112px; }
+.contacto form .boton { width: 100%; padding-block: 16px; border: 0; font-size: 19px; text-align: center; cursor: pointer; } .contacto .boton:focus-visible { box-shadow: inset 0 0 0 3px var(--navy-900); } .contacto .boton:disabled { opacity: .6; }
+.contacto .ct-trampa { position: absolute; left: -9999px; } .ct-error { padding: 12px 16px; background: #fbe9de; color: var(--orange-700); font-weight: 600; } .ct-listo { padding: 40px 0; }
+@media (min-width: 900px) and (max-height: 760px) { .contacto { padding-block: 20px; } .ct-texto { padding: 24px 36px 26px; } .contacto h2 { font-size: 32px; } .ct-texto h2 + p { margin-top: 4px; font-size: 16px; } .contacto form { gap: 12px; margin-top: 14px; } .contacto label { gap: 3px; font-size: 16px; } .contacto :is(input, textarea) { padding: 8px 12px; } .contacto textarea { min-height: 80px; } .contacto form .boton { padding-block: 12px; } }
+@media (max-width: 899px) {
+  .contacto { display: block; justify-items: normal; min-height: 0; padding: 0 14px 40px; } .ct-escena { display: block; position: relative; aspect-ratio: 4 / 3; margin: 0 -14px; } .ct-texto { width: auto; max-width: 620px; margin: -44px auto 0; padding: 30px 20px 24px; } .ct-texto h2 + p { font-size: 17px; }
+}
+@media (max-width: 520px) { .ct-dos { grid-template-columns: 1fr; } }

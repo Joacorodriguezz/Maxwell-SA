@@ -1,4 +1,5 @@
-import { DESTACADOS, TRABAJOS } from './contenido';
+import type { Trabajo } from '@/lib/tipos';
+import { DESTACADOS } from './contenido';
 
 /** alto: altura óptica del logo, en px, para que todos pesen parecido. */
 type Logo = { archivo: string; alto: number };
@@ -15,7 +16,13 @@ const FICHA: [nombre: string, corto: string, logo?: Logo][] = [
   ['Sicem S.R.L.', 'Sicem'], ['Gelvez S.R.L.', 'Gelvez', { archivo: 'gelvez.png', alto: 52 }], ['ICYM S.A.', 'ICYM', { archivo: 'icym.png', alto: 62 }], ['Trexcin Construcciones S.A.', 'Trexcin Construcciones', { archivo: 'trexcin.png', alto: 74 }],
   ['Ingeniería y Construcciones Alsina S.A.', 'Ingeniería y Construcciones Alsina', { archivo: 'alsina.png', alto: 74 }],
 ];
-export const CLIENTES: Cliente[] = FICHA.map(([nombre, corto, logo]) => ({
-  nombre, corto, logo,
-  trabajos: [...DESTACADOS.filter(d => d.cliente === nombre).map(d => ({ titulo: d.titulo, lugar: '' })), ...TRABAJOS.filter(t => t[3] === nombre).map(t => ({ titulo: t[1], lugar: t[2] }))],
-}));
+export const NOMBRES = FICHA.map(([n]) => n);
+
+/** Cada cliente con lo que se hizo para él. Los que se agregan desde el panel aparecen al final, con el nombre escrito. */
+export function clientes(trabajos: Trabajo[]): Cliente[] {
+  const nuevos = [...new Set(trabajos.map(t => t.cliente))].filter(n => !NOMBRES.includes(n)).map(n => [n, n] as (typeof FICHA)[number]);
+  return [...FICHA, ...nuevos].map(([nombre, corto, logo]) => ({
+    nombre, corto, logo,
+    trabajos: [...DESTACADOS.filter(d => d.cliente === nombre).map(d => ({ titulo: d.titulo, lugar: '' })), ...trabajos.filter(t => t.cliente === nombre).map(t => ({ titulo: t.titulo, lugar: t.lugar }))],
+  })).filter(c => c.trabajos.length);
+}

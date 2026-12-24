@@ -1,0 +1,210 @@
+[
+  {
+    "id": "nueva-subestacion-2-33-0-4-kv-proyecto-fame",
+    "rubro": "Electricidad",
+    "titulo": "Nueva Subestación 2 (33/0,4 kV), proyecto FAME",
+    "lugar": "Terminal San Lorenzo",
+    "cliente": "YPF S.A.",
+    "visible": true
+  },
+  {
+    "id": "adecuacion-del-sistema-electrico-de-33-kv",
+    "rubro": "Electricidad",
+    "titulo": "Adecuación del sistema eléctrico de 33 kV",
+    "lugar": "Planta de GLP San Lorenzo",
+    "cliente": "YPF S.A.",
+    "visible": true
+  },
+  {
+    "id": "adecuacion-de-la-red-electrica-de-13-2-kv",
+    "rubro": "Electricidad",
+    "titulo": "Adecuación de la red eléctrica de 13,2 kV",
+    "lugar": "Terminal Dock Sud",
+    "cliente": "YPF S.A.",
+    "visible": true
+  },
+  {
+    "id": "nuevos-alimentadores-en-13-2-kv",
+    "rubro": "Electricidad",
+    "titulo": "Nuevos alimentadores en 13,2 kV",
+    "lugar": "Petroquímica La Plata",
+    "cliente": "Tisico S.A.",
+    "visible": true
+  },
+  {
+    "id": "anillo-3-vinculo-entre-tres-subestaciones-en-13-8-kv",
+    "rubro": "Electricidad",
+    "titulo": "Anillo 3: vínculo entre tres subestaciones en 13,8 kV",
+    "lugar": "Refinería La Plata",
+    "cliente": "Deca Electromecánica",
+    "visible": true
+  },
+  {
+    "id": "adecuacion-de-las-subestaciones-1-y-21-con-conforme-a-obra",
+    "rubro": "Electricidad",
+    "titulo": "Adecuación de las Subestaciones 1 y 21, con conforme a obra",
+    "lugar": "Refinería La Plata",
+    "cliente": "Deca Electromecánica",
+    "visible": true
+  },
+  {
+    "id": "basica-extendida-y-pliego-para-instalacion-en-6600-v",
+    "rubro": "Electricidad",
+    "titulo": "Básica extendida y pliego para instalación en 6600 V",
+    "lugar": "Planta Ensenada",
+    "cliente": "Petroken S.A.",
+    "visible": true
+  },
+  {
+    "id": "nueva-sala-de-ups-para-la-planta-de-coke-a",
+    "rubro": "Electricidad",
+    "titulo": "Nueva sala de UPS para la planta de Coke A",
+    "lugar": "Refinería La Plata",
+    "cliente": "Flowserve S.A.",
+    "visible": true
+  },
+  {
+    "id": "adecuacion-de-la-iluminacion",
+    "rubro": "Electricidad",
+    "titulo": "Adecuación de la iluminación",
+    "lugar": "Tres estaciones reductoras de presión",
+    "cliente": "BAGSA",
+    "visible": true
+  },
+  {
+    "id": "conforme-a-obra-de-la-nueva-central-termica-olavarria",
+    "rubro": "Electricidad",
+    "titulo": "Conforme a obra de la nueva Central Térmica Olavarría",
+    "lugar": "Olavarría",
+    "cliente": "Ronza Ingeniería S.A.",
+    "visible": true
+  },
+  {
+    "id": "cambio-de-linea-de-gasoil-de-16-y-2-km",
+    "rubro": "Cañerías y procesos",
+    "titulo": "Cambio de línea de gasoil de 16\" y 2 km",
+    "lugar": "Refinería y Cabecera La Plata",
+    "cliente": "Tisea S.A.",
+    "visible": true
+  },
+  {
+    "id": "repotenciacion-del-oleoducto-puesto-hernandez-lujan-de-cuyo",
+    "rubro": "Cañerías y procesos",
+    "titulo": "Repotenciación del oleoducto Puesto Hernández – Luján de Cuyo",
+    "lugar": "Neuquén y Mendoza",
+    "cliente": "YPF S.A.",
+    "visible": true
+  },
+  {
+    "id": "cuadro-regulador-en-el-gasoducto-troncal-norte-de-tgn",
+    "rubro": "Cañerías y procesos",
+    "titulo": "Cuadro regulador en el gasoducto troncal norte de TGN",
+    "lugar": "Tramo 91",
+    "cliente": "Gelvez S.R.L.",
+    "visible": true
+  },
+  {
+    "id": "mejora-de-la-operacion-del-tope-de-la-columna-da101",
+    "rubro": "Cañerías y procesos",
+    "titulo": "Mejora de la operación del tope de la columna DA101",
+    "lugar": "Vacío Lubricantes",
+    "cliente": "YPF S.A.",
+    "visible": true
+  },
+  {
+    "id": "playa-de-descarga-y-envio-de-aceite-proyecto-puma",
+    "rubro": "Cañerías y procesos",
+    "titulo": "Playa de descarga y envío de aceite, proyecto PUMA",
+    "lugar": "Ricardo Rojas, Buenos Aires",
+    "cliente": "Ford Motors Co.",
+    "visible": true
+  },
+  {
+    "id": "nueva-planta-de-asfalto-modificado",
+    "rubro": "Cañerías y procesos",
+    "titulo": "Nueva Planta de Asfalto Modificado",
+    "lugar": "Refinería La Plata",
+    "cliente": "YPF S.A.",
+    "visible": true
+  },
+  {
+    "id": "controladores-de-presion-nivel-y-temperatura",
+    "rubro": "Instrumentación",
+    "titulo": "Controladores de presión, nivel y temperatura",
+    "lugar": "Unidad 2400 de PAO",
+    "cliente": "YPF S.A.",
+    "visible": true
+  },
+  {
+    "id": "aumento-de-la-capacidad-de-despacho-con-dos-bombas-de-75-hp",
+    "rubro": "Instrumentación",
+    "titulo": "Aumento de la capacidad de despacho, con dos bombas de 75 HP",
+    "lugar": "Terminal Dock Sud",
+    "cliente": "Sicem S.R.L.",
+    "visible": true
+  },
+  {
+    "id": "sistema-visual-para-la-mesa-de-optimizacion-energetica",
+    "rubro": "Instrumentación",
+    "titulo": "Sistema visual para la mesa de optimización energética",
+    "lugar": "Centrales de Generación I y II",
+    "cliente": "YPF S.A.",
+    "visible": true
+  },
+  {
+    "id": "canal-y-planta-de-tratamiento-de-efluentes-liquidos",
+    "rubro": "Agua y efluentes",
+    "titulo": "Canal y planta de tratamiento de efluentes líquidos",
+    "lugar": "La Escondida, Chaco",
+    "cliente": "Indunor S.A.",
+    "visible": true
+  },
+  {
+    "id": "bombeo-automatico-con-dos-bombas-de-25-hp-en-planta-de-eflue",
+    "rubro": "Agua y efluentes",
+    "titulo": "Bombeo automático con dos bombas de 25 HP en planta de efluentes",
+    "lugar": "Complejo Industrial Ensenada",
+    "cliente": "YPF S.A.",
+    "visible": true
+  },
+  {
+    "id": "nueva-pileta-api-14-basica-detalle-e-instrumentacion",
+    "rubro": "Agua y efluentes",
+    "titulo": "Nueva pileta API 14: básica, detalle e instrumentación",
+    "lugar": "Refinería La Plata",
+    "cliente": "YPF S.A.",
+    "visible": true
+  },
+  {
+    "id": "nuevo-almacen-1",
+    "rubro": "Civil",
+    "titulo": "Nuevo Almacén 1",
+    "lugar": "Refinería La Plata",
+    "cliente": "Trexcin Construcciones S.A.",
+    "visible": true
+  },
+  {
+    "id": "ampliacion-del-edificio-de-compras-y-contrataciones",
+    "rubro": "Civil",
+    "titulo": "Ampliación del edificio de Compras y Contrataciones",
+    "lugar": "Refinería La Plata",
+    "cliente": "Ingeniería y Construcciones Alsina S.A.",
+    "visible": true
+  },
+  {
+    "id": "traslado-y-bunkerizado-de-la-sala-de-control",
+    "rubro": "Civil",
+    "titulo": "Traslado y bunkerizado de la sala de control",
+    "lugar": "Unidad HTP",
+    "cliente": "YPF S.A.",
+    "visible": true
+  },
+  {
+    "id": "nuevo-vestuario-de-la-unidad-topping-c",
+    "rubro": "Civil",
+    "titulo": "Nuevo vestuario de la Unidad Topping C",
+    "lugar": "Refinería La Plata",
+    "cliente": "ICYM S.A.",
+    "visible": true
+  }
+]

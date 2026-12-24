@@ -1,7 +1,7 @@
 'use client';
 import { startTransition, useActionState, useEffect, useState, type ChangeEvent, type FormEvent } from 'react';
 import { CATEGORIAS, fechaLarga, type Noticia } from '@/lib/tipos';
-import { guardar } from '../acciones';
+import { guardar } from '../../acciones';
 
 /** Reduce la foto a 1800 px antes de subirla. De paso le quita la ubicación y otros datos del celular. */
 async function reducir(f: File) {
