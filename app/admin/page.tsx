@@ -2,14 +2,14 @@ import Link from 'next/link';
 import { Logo } from '@/components/Logo';
 import { consultas } from '@/lib/consultas';
 import { todas } from '@/lib/noticias';
-import { adentro } from '@/lib/sesion';
+import { adentro, modo } from '@/lib/sesion';
 import { fechaHora, fechaLarga } from '@/lib/tipos';
 import { trabajos } from '@/lib/trabajos';
 import { Entrada } from './Entrada';
 import { Marco } from './Marco';
 
-export default async function Page() {
-  if (!(await adentro())) return <main className="p-centro"><Logo width={190} tone="negativo" /><Entrada /><Link href="/">Volver al sitio</Link></main>;
+export default async function Page({ searchParams }: { searchParams: Promise<{ falla?: string }> }) {
+  if (!(await adentro())) return <main className="p-centro"><Logo width={190} tone="negativo" /><Entrada modo={modo()} falla={(await searchParams).falla} /><Link href="/">Volver al sitio</Link></main>;
   const [c, n, t] = await Promise.all([consultas(), todas(), trabajos()]);
   const nuevas = c.filter(x => x.estado === 'nueva'), curso = c.filter(x => x.estado === 'curso').length, borradores = n.filter(x => !x.publicada);
   return (

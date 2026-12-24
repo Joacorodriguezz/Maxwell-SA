@@ -27,3 +27,7 @@
 .p-titulo > div { max-width: 44em; }
 @media (max-width: 1180px) { .p-marco { display: block; } .p-lado { position: static; height: auto; flex-flow: row wrap; align-items: center; gap: 14px 28px; padding: 16px 20px 8px; } .p-lado nav { order: 3; width: 100%; display: flex; gap: 24px; overflow-x: auto; } .p-lado nav a { gap: 8px; padding: 10px 0; font-size: 17px; white-space: nowrap; } .p-lado nav [aria-current] { box-shadow: inset 0 -3px var(--orange-500); } .p-salir { margin: 0 0 0 auto; display: flex; gap: 20px; } .p-marco .p-cuerpo { padding-top: 32px; } }
 @media (max-width: 899px) { .p-cuerpo h1 { font-size: 34px; } .p-par, .p-consultas > li, .p-tabla li { grid-template-columns: minmax(0, 1fr); } .p-par { gap: 0; } .p-consultas > li { gap: 18px; padding: 20px; } .p-mover { justify-items: start; } .p-mover > form { display: flex; } .p-mover > form button + button { border: 0; } .p-filas a { grid-template-columns: minmax(0, 1fr); gap: 2px; } .p-bloque { padding: 20px; } .p-tabla li { gap: 4px; } }
+
+/* Entrada */
+.p-entrada form { display: grid; gap: 20px; } .p-google { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 13px 18px; border: 1px solid var(--navy-400); background: #fff; color: var(--navy-900); font-weight: 600; text-decoration: none; } .p-google:hover { background: var(--navy-50); border-color: var(--navy-900); } .p-salir span { max-width: 200px; overflow: hidden; text-overflow: ellipsis; color: var(--navy-200); font-size: 15px; }
+@media (max-width: 1180px) { .p-salir span { display: none; } }
