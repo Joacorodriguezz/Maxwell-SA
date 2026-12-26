@@ -9,3 +9,9 @@ next-env.d.ts
 
 # Consultas recibidas: datos personales, nunca al repositorio
 /datos/privado/
+
+# Cloudflare: compilación, base simulada y copia de lo publicado
+.open-next
+.wrangler
+.publicado
+.dev.vars*

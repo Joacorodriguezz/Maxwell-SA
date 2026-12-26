@@ -70,8 +70,9 @@ export async function volverDeGoogle(q: URLSearchParams): Promise<Falla | null> 
 
 /** La sesión abierta, o null. El correo se vuelve a comparar con la lista: sacarlo de ADMIN_CORREOS corta el acceso aunque la sesión siga vigente. */
 export async function sesion(): Promise<{ correo: string } | null> {
-  const m = modo(); if (m !== 'google' && m !== 'clave') return null;
-  const s = abrir<{ correo: string; vence: number }>(m, (await cookies()).get(GALLETA)?.value);
+  // Las galletas se leen antes que nada: así Next arma el panel en cada pedido y no lo deja fijo al compilar, cuando todavía no están las claves.
+  const galleta = (await cookies()).get(GALLETA)?.value, m = modo(); if (m !== 'google' && m !== 'clave') return null;
+  const s = abrir<{ correo: string; vence: number }>(m, galleta);
   return s && (m === 'clave' || correos().includes(s.correo)) ? { correo: s.correo } : null;
 }
 export const adentro = async () => !!(await sesion());

@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "maxwell-sa",
+  // Cuenta de la empresa: evita publicar por error en otra.
+  "account_id": "78baf57d37a2a05aade8e942e87d3eda",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "maxwell-sa" }],
+  // La misma base y el mismo KV sirven para los datos del panel y para las páginas ya armadas.
+  "d1_databases": [
+    { "binding": "DB", "database_name": "maxwell-sa", "database_id": "fc495c91-e617-4cc2-808e-776cf113841d", "migrations_dir": "migrations" },
+    { "binding": "NEXT_TAG_CACHE_D1", "database_name": "maxwell-sa", "database_id": "fc495c91-e617-4cc2-808e-776cf113841d" }
+  ],
+  "kv_namespaces": [
+    { "binding": "FOTOS", "id": "38c70eec2e83438aa6ba883e3f1cb47b" },
+    { "binding": "NEXT_INC_CACHE_KV", "id": "38c70eec2e83438aa6ba883e3f1cb47b" }
+  ],
+  "observability": { "enabled": true }
+}

@@ -7,8 +7,3 @@ export const fechaLarga = (f: string) => new Date(`${f}T12:00:00Z`).toLocaleDate
 
 export const RUBROS = ['Electricidad', 'Cañerías y procesos', 'Instrumentación', 'Agua y efluentes', 'Civil'] as const;
 export type Trabajo = { id: string; rubro: (typeof RUBROS)[number]; titulo: string; lugar: string; cliente: string; visible: boolean };
-
-export const ESTADOS = { nueva: 'Nueva', curso: 'En curso', cerrada: 'Cerrada' } as const;
-export type EstadoConsulta = keyof typeof ESTADOS;
-export type Consulta = { id: string; /** ISO */ fecha: string; nombre: string; empresa: string; /** Correo o teléfono, como lo escribió. */ contacto: string; mensaje: string; estado: EstadoConsulta; nota: string };
-export const fechaHora = (f: string) => new Date(f).toLocaleString('es-AR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'America/Argentina/Buenos_Aires' });

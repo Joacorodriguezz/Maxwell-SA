@@ -2,9 +2,8 @@
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import { cambiar, guardarFoto, todas } from '@/lib/noticias';
-import { cambiarConsultas } from '@/lib/consultas';
 import { entrar, exigir, salir } from '@/lib/sesion';
-import { CATEGORIAS, ESTADOS, RUBROS, type Consulta, type EstadoConsulta, type Noticia, type Trabajo } from '@/lib/tipos';
+import { CATEGORIAS, RUBROS, type Noticia, type Trabajo } from '@/lib/tipos';
 import { cambiarTrabajos } from '@/lib/trabajos';
 
 export type Estado = { error?: string };
@@ -47,12 +46,6 @@ const deLista = async (d: FormData, f: (l: Noticia[], id: string) => Noticia[]) 
 export async function fijar(d: FormData) { await deLista(d, (l, id) => l.map(n => ({ ...n, fijada: n.id === id ? !n.fijada : false }))); }
 export async function alternar(d: FormData) { await deLista(d, (l, id) => l.map(n => (n.id === id ? { ...n, publicada: !n.publicada } : n))); }
 export async function eliminar(d: FormData) { await deLista(d, (l, id) => l.filter(n => n.id !== id)); }
-
-/* Consultas */
-const deConsulta = async (d: FormData, f: (c: Consulta) => Consulta | null) => { await exigir(); const id = String(d.get('id')); await cambiarConsultas(l => l.flatMap(c => (c.id === id ? f(c) ?? [] : c))); revalidatePath('/admin', 'layout'); };
-export async function mover(d: FormData) { const e = String(d.get('estado')); if (Object.hasOwn(ESTADOS, e)) await deConsulta(d, c => ({ ...c, estado: e as EstadoConsulta })); }
-export async function anotar(d: FormData) { await deConsulta(d, c => ({ ...c, nota: String(d.get('nota') ?? '').trim().slice(0, 2000) })); }
-export async function borrarConsulta(d: FormData) { await deConsulta(d, () => null); }
 
 /* Trabajos */
 export async function guardarTrabajo(_: Estado, d: FormData): Promise<Estado> {

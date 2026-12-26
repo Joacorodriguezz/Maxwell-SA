@@ -24,7 +24,7 @@ export function Entrada({ modo, falla }: { modo: Modo; falla?: string }) {
   const error = falla && Object.hasOwn(FALLAS, falla) ? FALLAS[falla] : null;
   return (
     <div className="p-entrada">
-      <h1>Iniciar sesión</h1><p>Es el acceso de la empresa a consultas, noticias y trabajos.</p>
+      <h1>Iniciar sesión</h1><p>Es el acceso de la empresa a noticias y trabajos.</p>
       {error && <p className="p-error" role="alert">{error}</p>}
       {modo === 'google' && (
         // Un enlace común, no <Link>: la precarga empezaría un ingreso sin que nadie lo pida.
