@@ -13,7 +13,7 @@ export async function demasiados(direccion: string, ventana: number, maximo: num
 }
 
 // Direcciones del sitio desde las que se acepta el formulario. Van también en el widget de Turnstile.
-const SITIOS = ['maxwellsa.com.ar', 'www.maxwellsa.com.ar', 'maxwell-sa.maxwell-sa.workers.dev'];
+const SITIOS = ['maxwellsa.ar', 'maxwellsa.com.ar', 'www.maxwellsa.com.ar', 'maxwell-sa.maxwell-sa.workers.dev'];
 
 /** Le pregunta a Cloudflare Turnstile si la comprobación que hizo el navegador es válida. Cada una sirve una sola vez. */
 export async function esPersona(comprobante: string, direccion: string | null): Promise<boolean> {

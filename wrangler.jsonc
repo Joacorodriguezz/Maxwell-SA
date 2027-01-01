@@ -3,6 +3,10 @@
   "name": "maxwell-sa",
   // Cuenta de la empresa: evita publicar por error en otra.
   "account_id": "78baf57d37a2a05aade8e942e87d3eda",
+  // Dominio del sitio nuevo. maxwellsa.com.ar sigue con el sitio anterior y el correo: no agregarlo sin avisar.
+  "routes": [{ "pattern": "maxwellsa.ar", "custom_domain": true }],
+  // Con un dominio cargado, la dirección workers.dev se apaga si no se pide.
+  "workers_dev": true,
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
